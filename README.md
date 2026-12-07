@@ -156,6 +156,6 @@ _"Ship fast, learn faster."_
 
 **Let's connect →** [LinkedIn](https://linkedin.com/in/bhushan-nanvare) · [GitHub](https://github.com/Bhushan-Nanvare) · [Email](mailto:bhushanofficial123@gmail.com)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Bhushan_Nanvare&color=a78bfa&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=Bhushan-Nanvare&color=a78bfa&style=flat-square&label=Profile+Views)
 
 </div>
